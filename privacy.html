@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>心晴 · 隐私政策</title>
+    <style>
+      :root {
+        --bg: #f6f3ee;
+        --ink: #292524;
+        --muted: #57534e;
+        --line: #ece7df;
+        --accent: #eb7642;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+        line-height: 1.85;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 56px 24px 96px;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 8px;
+      }
+      header img { width: 40px; height: 40px; border-radius: 11px; }
+      h1 { font-size: 26px; margin: 18px 0 6px; letter-spacing: -0.01em; }
+      .meta { font-size: 13px; color: #8a837c; margin-bottom: 34px; }
+      h2 { font-size: 17px; margin: 34px 0 10px; }
+      p, li { font-size: 15px; color: var(--muted); }
+      ul { padding-left: 20px; }
+      li { margin: 6px 0; }
+      .card {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 18px 20px;
+        margin: 14px 0;
+      }
+      strong { color: var(--ink); }
+      a { color: var(--accent); text-decoration: none; }
+      footer {
+        margin-top: 48px;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        font-size: 13px;
+        color: #8a837c;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="/icon128.png" alt="" />
+        <strong>心晴</strong>
+      </header>
+      <h1>隐私政策</h1>
+      <p class="meta">适用产品：心晴 Chrome 扩展、心晴 macOS / iOS / Android 客户端 · 更新于 2026 年 12 月 9 日</p>
+
+      <p>
+        心晴是一个情绪记录工具。我们尽量少收，也只收为了让你在多个设备上看到同一份记录所必需的部分。这份政策说明我们收什么、为什么收、存在哪、以及你能怎么删掉它。
+      </p>
+
+      <h2>一、我们收集哪些信息</h2>
+      <div class="card">
+        <ul>
+          <li><strong>账号信息</strong>：邮箱地址；密码以哈希形式保存，我们看不到明文。使用第三方登录时只接收对应的稳定用户标识。</li>
+          <li><strong>你主动记录的内容</strong>：心情档位、能量值、标签、文字备注，以及记录时间。</li>
+          <li><strong>解压练习记录</strong>：在应用或 Chrome 扩展中完成的呼吸、碎纸机、着陆、眼肩放松等练习的类型、时间与时长。登录后会与你的账号绑定并同步到我们自建的服务器，用于在 iOS、Android、macOS 与浏览器扩展之间保持一致；未登录时只保存在本机。</li>
+          <li><strong>必要的技术信息</strong>：为防刷而生成的验证码校验记录（含请求 IP 与时间，短时保存在服务端内存，过期即失）。</li>
+        </ul>
+      </div>
+
+      <h2>二、我们不收集什么</h2>
+      <ul>
+        <li>不读取你浏览的网页内容、网址历史、书签或下载记录。Chrome 扩展只在扩展面板打开时运行，权限仅限本地存储与本站接口。</li>
+        <li>不采集通讯录、短信、相册、精确地理位置、设备唯一广告标识。</li>
+        <li>不含任何第三方广告 SDK、统计埋点或行为追踪脚本。</li>
+        <li>不会把你的记录用于训练模型，也不会出售、出租给任何第三方。</li>
+      </ul>
+
+      <h2>三、信息如何使用</h2>
+      <ul>
+        <li>展示你的历史记录、日历、统计与周期复盘。</li>
+        <li>在你自己触发「回响」功能时，把你的当条记录（心情、能量、标签、备注）发送到我们部署的接口，生成一段回应文字。若未配置模型服务，则由服务端本地规则生成，不发送给任何模型厂商。</li>
+        <li>发送登录 / 注册 / 重置密码的邮箱验证码。</li>
+      </ul>
+
+      <h2>四、存储与安全</h2>
+      <ul>
+        <li>账号与记录存储在我们自建的服务器（位于中华人民共和国境内）与 PostgreSQL 数据库中。</li>
+        <li>传输链路使用 HTTPS 加密；密码使用加盐哈希保存；接口使用令牌鉴权，令牌只保存在客户端本地。</li>
+        <li>Chrome 扩展的本地数据（登录令牌、练习记录、偏好）保存在浏览器扩展存储区，卸载扩展即随之删除本地副本；已同步到账号的记录保存在服务器，可在解压页清空，清空会同时删除本机与云端记录。</li>
+      </ul>
+
+      <h2>五、你的权利</h2>
+      <ul>
+        <li><strong>查看与导出</strong>：可随时在各端的记录列表与统计中查看自己的全部数据。</li>
+        <li><strong>更正</strong>：可编辑或删除任意一条记录。</li>
+        <li><strong>删除</strong>：可以在解压页清空练习记录，本机与云端一并软删除（解压页 → 最近练习 → 清空）；如需注销账号并删除全部云端数据，请使用注册邮箱来信申请，我们会在 7 个工作日内完成。</li>
+        <li><strong>撤回</strong>：不登录也可以使用扩展的解压与本地记录功能。</li>
+      </ul>
+
+      <h2>六、儿童</h2>
+      <p>本产品不面向 14 周岁以下儿童，我们不会主动收集其个人信息。若发现误收集，将尽快删除。</p>
+
+      <h2>七、政策变更</h2>
+      <p>若收集范围或使用方式发生实质变化，我们会在本页更新并修改上方日期；重大变化会在应用内提示。</p>
+
+      <h2>八、联系我们</h2>
+      <p>
+        运营者：苏州源星康信息科技有限公司<br />
+        邮箱：<a href="mailto:richard@grow365.com.cn">richard@grow365.com.cn</a><br />
+        主页：<a href="https://xinqing.grow365.com.cn">xinqing.grow365.com.cn</a>
+      </p>
+
+      <footer>本页同时作为心晴 Chrome 扩展在 Chrome 应用商店的隐私政策说明页面。</footer>
+    </main>
+  </body>
+</html>
