@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Screenshot Studio — Privacy Policy</title>
+    <style>
+      :root {
+        --bg: #f4f8fb;
+        --ink: #0f172a;
+        --muted: #475569;
+        --line: #e2e8f0;
+        --accent: #0f8c8c;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        line-height: 1.8;
+      }
+      main { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+      header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+      header img { width: 40px; height: 40px; border-radius: 11px; }
+      h1 { font-size: 30px; margin: 18px 0 6px; letter-spacing: -0.02em; }
+      .meta { font-size: 13px; color: #7c8794; margin-bottom: 34px; }
+      h2 { font-size: 18px; margin: 34px 0 10px; }
+      p, li { font-size: 15px; color: var(--muted); }
+      ul { padding-left: 20px; }
+      li { margin: 6px 0; }
+      .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 14px 0; }
+      strong { color: var(--ink); }
+      a { color: var(--accent); text-decoration: none; }
+      footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: #7c8794; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="https://richardliuxc.github.io/xinqing-site/icon128.png" alt="" />
+        <strong>Screenshot Studio</strong>
+      </header>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Applies to the Screenshot Studio Chrome extension · Effective December 27, 2026</p>
+
+      <p>
+        Screenshot Studio is a local-first screenshot and annotation tool published by
+        Suzhou Yuanxingkang Information Technology Co., Ltd. This policy explains what the
+        extension accesses, where your screenshots go, and how to remove local data.
+      </p>
+
+      <div class="card">
+        <strong>Short version:</strong> screenshots and edits stay on your device. We do not
+        have an account system, we do not upload your screenshots, and we do not use
+        analytics, advertising or tracking.
+      </div>
+
+      <h2>1. What the extension accesses</h2>
+      <ul>
+        <li><strong>Page content:</strong> only after you click the extension icon or use its keyboard shortcut, the extension captures the visible tab, a region you drag, or a scrolling page so it can create the screenshot you asked for.</li>
+        <li><strong>Clipboard:</strong> only when you click “Copy image”. The PNG is written to your system clipboard at that moment.</li>
+        <li><strong>Local storage:</strong> the most recent 12 screenshots are kept in the browser’s local extension storage so the editor can reopen them. They are not synced to a server.</li>
+      </ul>
+
+      <h2>2. What we do not collect</h2>
+      <p>
+        We do not collect names, email addresses, account credentials, health data, financial
+        data, precise location, browsing history, keystrokes or analytics events. The extension
+        contains no remote code and makes no network request to our servers.
+      </p>
+
+      <h2>3. Permissions and why they are needed</h2>
+      <ul>
+        <li><strong>activeTab</strong> — temporarily access the current tab after you invoke the extension, so it can take the screenshot.</li>
+        <li><strong>scripting</strong> — inject the region-selection overlay and the scrolling-capture helper into that tab.</li>
+        <li><strong>tabs</strong> — read the active tab and open the editor with the captured image.</li>
+        <li><strong>storage</strong> — keep the most recent screenshots on your device for the editor.</li>
+        <li><strong>unlimitedStorage</strong> — long scrolling screenshots can exceed the default extension storage quota.</li>
+        <li><strong>clipboardWrite</strong> — copy the finished PNG to your clipboard when you ask for it.</li>
+      </ul>
+
+      <h2>4. Sharing and third parties</h2>
+      <p>
+        We do not sell, rent or transfer your screenshots or any user data to third parties.
+        There are no third-party analytics, advertising or crash-reporting SDKs in the extension.
+      </p>
+
+      <h2>5. Retention and deletion</h2>
+      <p>
+        Recent screenshots remain in local extension storage until they are replaced by newer
+        shots or you remove the extension. Downloaded PNG/JPG files remain in your Downloads
+        folder until you delete them. Removing the extension clears its local storage.
+      </p>
+
+      <h2>6. Children</h2>
+      <p>
+        The extension is a general-purpose productivity tool and is not directed to children
+        under 13. We do not knowingly collect personal information from children.
+      </p>
+
+      <h2>7. Changes</h2>
+      <p>
+        If this policy changes, the updated version will be posted on this page with a new
+        effective date. Material changes will be reflected in the extension’s store listing.
+      </p>
+
+      <h2>8. Contact</h2>
+      <p>
+        Questions about this policy or the extension:<br />
+        Suzhou Yuanxingkang Information Technology Co., Ltd.<br />
+        Email: <a href="mailto:support@grow365.com.cn">support@grow365.com.cn</a>
+      </p>
+
+      <footer>
+        Screenshot Studio is not affiliated with Google or Chrome. Chrome is a trademark of
+        Google LLC.
+      </footer>
+    </main>
+  </body>
+</html>
