@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Screenshot Studio — Capture, mark up, done</title>
+    <meta name="description" content="A local-first Chrome screenshot tool: visible area, region or scrolling capture, built-in mosaic, arrows, shapes, numbered badges, text and crop. Copy or download in one click." />
+    <style>
+      :root {
+        --ink: #0f172a;
+        --muted: #475569;
+        --line: #e2e8f0;
+        --teal: #0f8c8c;
+        --blue: #2563eb;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: #f8fafc;
+        font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        line-height: 1.7;
+      }
+      .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+      header { padding: 22px 0; border-bottom: 1px solid var(--line); background: #fff; }
+      .nav { display: flex; align-items: center; gap: 12px; }
+      .nav img { width: 36px; height: 36px; border-radius: 10px; }
+      .nav strong { font-size: 17px; }
+      .nav a { margin-left: auto; color: var(--muted); text-decoration: none; font-size: 14px; }
+      .hero { padding: 72px 0 54px; background: linear-gradient(135deg, #ecfeff 0%, #eff6ff 60%, #f8fafc 100%); }
+      .hero h1 { font-size: 48px; line-height: 1.12; letter-spacing: -0.03em; margin: 0 0 18px; max-width: 720px; }
+      .hero p { font-size: 19px; color: var(--muted); max-width: 660px; margin: 0 0 26px; }
+      .badges { display: flex; flex-wrap: wrap; gap: 10px; }
+      .badge { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; font-size: 13px; color: var(--muted); }
+      section { padding: 52px 0; }
+      h2 { font-size: 28px; letter-spacing: -0.02em; margin: 0 0 8px; }
+      .lead { color: var(--muted); margin: 0 0 28px; }
+      .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+      .card h3 { font-size: 16px; margin: 0 0 8px; }
+      .card p { margin: 0; color: var(--muted); font-size: 14px; }
+      .steps { counter-reset: s; display: grid; gap: 14px; }
+      .step { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px 20px 64px; position: relative; }
+      .step::before { counter-increment: s; content: counter(s); position: absolute; left: 20px; top: 20px; width: 28px; height: 28px; border-radius: 50%; background: var(--teal); color: #fff; font-size: 14px; font-weight: 700; display: grid; place-items: center; }
+      .step strong { display: block; margin-bottom: 4px; }
+      .step span { color: var(--muted); font-size: 14px; }
+      .privacy { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
+      .privacy ul { margin: 10px 0 0; padding-left: 20px; color: var(--muted); font-size: 15px; }
+      .privacy li { margin: 6px 0; }
+      footer { border-top: 1px solid var(--line); padding: 30px 0 60px; color: #7c8794; font-size: 13px; background: #fff; }
+      footer a { color: var(--teal); text-decoration: none; }
+      @media (max-width: 760px) {
+        .hero h1 { font-size: 36px; }
+        .grid { grid-template-columns: 1fr; }
+        .nav a { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <img src="screenshot-studio-icon128.png" alt="" />
+        <strong>Screenshot Studio</strong>
+        <a href="screenshot-studio-privacy.html">Privacy</a>
+      </div>
+    </header>
+
+    <div class="hero">
+      <div class="wrap">
+        <h1>Capture. Mark up. Done.</h1>
+        <p>
+          A local-first screenshot tool for Chrome. Grab the visible area, drag a region, or
+          stitch a long scrolling page into one clean image — then annotate it without leaving
+          your browser.
+        </p>
+        <div class="badges">
+          <span class="badge">Visible, region &amp; scrolling capture</span>
+          <span class="badge">Built-in editor</span>
+          <span class="badge">No account</span>
+          <span class="badge">No upload</span>
+          <span class="badge">English &amp; 简体中文</span>
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <div class="wrap">
+        <h2>Everything you need after the shot</h2>
+        <p class="lead">Screenshots open in a full editor tab, not a tiny popup.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Hide sensitive details</h3>
+            <p>Mosaic or solid blocks over names, emails, account numbers and faces.</p>
+          </div>
+          <div class="card">
+            <h3>Point at what matters</h3>
+            <p>Arrows, rectangles, ellipses, numbered badges and text labels.</p>
+          </div>
+          <div class="card">
+            <h3>Ship it in one click</h3>
+            <p>Crop, then copy the PNG to your clipboard or download PNG/JPG.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top: 0;">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <p class="lead">Three steps, no sign-in.</p>
+        <div class="steps">
+          <div class="step"><strong>Choose a capture mode</strong><span>Visible area, drag a region, or scroll-and-stitch a long page. Keyboard shortcuts: Alt+Shift+1/2/3.</span></div>
+          <div class="step"><strong>Mark it up</strong><span>The editor opens with your shot. Blur private data, add arrows, shapes, badges or text, and crop.</span></div>
+          <div class="step"><strong>Copy or download</strong><span>Copy the finished PNG straight to the clipboard, or save PNG/JPG. The last 12 shots stay locally for reuse.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top: 0;">
+      <div class="wrap privacy">
+        <h2>Private by design</h2>
+        <p class="lead" style="margin-bottom: 0;">Your screenshots never leave your device.</p>
+        <ul>
+          <li>No account, no cloud upload, no analytics, no advertising.</li>
+          <li>Page access only happens after you click the toolbar button or press a shortcut.</li>
+          <li>Recent screenshots are stored locally in the browser; removing the extension clears them.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <p>
+          Screenshot Studio is built by Suzhou Yuanxingkang Information Technology Co., Ltd.<br />
+          Support: <a href="mailto:support@grow365.com.cn">support@grow365.com.cn</a> ·
+          <a href="screenshot-studio-privacy.html">Privacy Policy</a>
+        </p>
+        <p>Chrome is a trademark of Google LLC. Screenshot Studio is not affiliated with Google.</p>
+      </div>
+    </footer>
+  </body>
+</html>
